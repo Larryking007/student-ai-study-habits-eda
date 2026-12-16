@@ -126,6 +126,4 @@ The notebook is saved with its outputs, so the charts and tables render directly
 
 ## Author
 
-**Ajikobi**: [GitHub](https://github.com/Larryking007) · [LinkedIn](www.linkedin.com/in/olanrewajumusa
-
-)
+**Ajikobi**: [GitHub](https://github.com/Larryking007) · [LinkedIn](www.linkedin.com/in/olanrewajumusa)
